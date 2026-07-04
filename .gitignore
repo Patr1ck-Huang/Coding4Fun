@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+screen_gate.json
+douyin_browser_profile/
+.venv/
+venv/
+env/
